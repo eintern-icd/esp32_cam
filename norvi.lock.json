@@ -2,8 +2,19 @@
   "version": 2,
   "enforcementLevel": "strict",
   "libraries": {
-    "manager": [],
-    "managerResolved": [],
+    "manager": [
+      {
+        "name": "esp32cam",
+        "version": "0.0.20250112",
+        "scope": "shared"
+      }
+    ],
+    "managerResolved": [
+      {
+        "name": "esp32cam",
+        "version": "0.0.20250112"
+      }
+    ],
     "git": []
   }
 }
