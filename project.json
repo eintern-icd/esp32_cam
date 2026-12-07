@@ -3,14 +3,22 @@
   "name": "esp32_cam",
   "target": {
     "framework": "arduino",
-    "board": "esp32:esp32:esp32_family",
-    "options": {},
-    "sketchPath": "sketch"
+    "board": "esp32:esp32:esp32cam",
+    "options": {
+      "CPUFreq": "240",
+      "DebugLevel": "none",
+      "EraseFlash": "all",
+      "FlashFreq": "40",
+      "FlashMode": "dio",
+      "PartitionScheme": "huge_app"
+    }
   },
-  "serial": null,
+  "serial": {
+    "baudRate": 115200
+  },
   "build": {
     "properties": []
   },
   "createdAt": "2026-12-07T05:53:45.514Z",
-  "updatedAt": "2026-12-07T05:53:45.514Z"
+  "updatedAt": "2026-12-07T10:03:05.248Z"
 }
