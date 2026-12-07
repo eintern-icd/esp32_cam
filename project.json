@@ -1,10 +1,11 @@
 {
   "schemaVersion": 2,
-  "name": "ESP32_CAM",
+  "name": "esp32_cam",
   "target": {
     "framework": "arduino",
-    "board": "esp32:esp32:esp32",
-    "options": {}
+    "board": "esp32:esp32:esp32_family",
+    "options": {},
+    "sketchPath": "sketch"
   },
   "serial": null,
   "build": {
